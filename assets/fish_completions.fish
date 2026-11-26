@@ -105,6 +105,7 @@ for option in config-home data-home
     complete -c timetrack -r -l $option -a '(__fish_complete_directories)'
 end
 complete -c timetrack -x -l max-table-width
+complete -c timetrack -f -l center-tables
 complete -c timetrack -f -l force-color
 complete -c timetrack -f -l no-color
 complete -c timetrack -x -l editor -s e -a '(__fish_complete_command)'
