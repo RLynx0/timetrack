@@ -270,7 +270,7 @@ where
             widths = fit_widths(&widths, limit);
             if center {
                 let full_width = widths.iter().map(|col_w| col_w + 3).sum::<usize>() + 1;
-                left_pad = " ".repeat((limit - full_width) / 2);
+                left_pad = " ".repeat(limit.saturating_sub(full_width) / 2);
             }
         }
 
