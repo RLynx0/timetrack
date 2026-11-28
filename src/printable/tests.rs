@@ -72,7 +72,7 @@ fn render(table: &Table<&str, &str>) -> String {
     owo_colors::set_override(false);
     let mut output = Vec::new();
     table
-        .render(&mut output, table.options.width.resolve())
+        .render(&mut output, table.options.width.resolve(), false)
         .unwrap();
     String::from_utf8(output).unwrap()
 }

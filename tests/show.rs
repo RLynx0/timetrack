@@ -324,9 +324,9 @@ fn global_editor_flag_overrides_env_and_keeps_edit_short_flag() {
         let mut command = fixture.root_command();
         command.env("EDITOR", "missing-timetrack-editor");
         if before {
-            command.args(["--editor", "/bin/echo", "edit", "config"]);
+            command.args(["--editor", "echo", "edit", "config"]);
         } else {
-            command.args(["edit", "config", "-e", "/bin/echo"]);
+            command.args(["edit", "config", "-e", "echo"]);
         }
         let output = command.output().unwrap();
         assert!(
