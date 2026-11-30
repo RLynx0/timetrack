@@ -1,11 +1,10 @@
 use crate::{
-    NONE_PRINT_VALUE,
     activity_entry::{
-        ActivityEntry, TrackedActivity,
         activity_groupings::{
-            AttendanceRange, CollapsedActivity, collapse_activities, get_attendance_ranges,
-            latest_attendance_ranges, latest_collapsed,
+            collapse_activities, get_attendance_ranges, latest_attendance_ranges, latest_collapsed,
+            AttendanceRange, CollapsedActivity,
         },
+        ActivityEntry, TrackedActivity,
     },
     activity_range::ActivityRange,
     cli,
@@ -13,6 +12,7 @@ use crate::{
     environment::Environment,
     print_smart_list, print_smart_table,
     style::green,
+    NONE_PRINT_VALUE,
 };
 use chrono::{DateTime, DurationRound, Local, TimeDelta};
 use color_eyre::eyre::Result;
@@ -238,8 +238,8 @@ fn print_activity_table(
         env.table_options();
         "Date" => col_date,
         "Start" => col_start,
-        "Hours" => col_hours,
         "End" => col_end,
+        "Hours" => col_hours,
         "Activity" => col_name,
         "WBS" => col_wbs,
         "Attendance" => col_attendance,
