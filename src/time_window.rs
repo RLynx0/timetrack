@@ -87,6 +87,7 @@ impl FromStr for Relative {
             "d" | "day" | "days" => Unit::Day,
             "w" | "week" | "weeks" => Unit::Week,
             "m" | "month" | "months" => Unit::Month,
+            "y" | "year" | "years" => Unit::Year,
             _ => {
                 return Err(format_err!(
                     "Invalid relative time '{input}'; use a count and unit (e.g. 3days)"

@@ -12,7 +12,8 @@ Relative periods (include the current bucket):
 - <n>d | <n>days     The last <n> days plus the current day
 - <n>w | <n>weeks    The last <n> weeks plus the current week
 - <n>m | <n>months   The last <n> months plus the current month
-- hour, day, week, month  Aliases for 0h, 0d, 0w, 0m
+- <n>y | <n>years    The last <n> years plus the current year
+- hour, day, week, month, year  Aliases for 0h, 0d, 0w, 0m
 
 Absolute buckets:
 - YYYY-MM | YYYY-MM-DD        Select that month or day
